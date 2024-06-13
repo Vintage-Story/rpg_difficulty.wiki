@@ -1,5 +1,5 @@
 # Blacklist
-Stores all entities that will not me considered to the status increase
+Stores all entities that will not be considered to the status increase
 
 # Whitelist
 Stores all entities that will receive status increase, everthing else is ignored
