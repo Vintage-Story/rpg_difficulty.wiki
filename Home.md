@@ -1,1 +1,27 @@
+# Configurations
 To do
+
+# Calculations
+In this sections you will see how every status is calculated
+
+### Blacklist / Whitelist
+The Blacklist -> All entities code in the blacklist will be completly ignored in the status calculation
+
+The Whiteist -> Only the entities in this list will be considered in the status calculation
+
+If a entity is on blacklist and whitelist at same time is ignored
+
+### Distance
+Every amount of ``increaseStatsEveryDistance`` a status for distance will be incremented this means all ``attributeStatsIncreaseEveryDistance`` will be increment by 1, for that specific entity, in resume every time you go away from x:0 z:0 the entities will become stronger and give more loot (by default)
+
+### Height
+Every negative amount of ``increaseStatsEveryDownHeight`` a status for height will be incremented, this is valid only for negative values, this means going up from ``baseStatusHeight`` will not count only number below ``baseStatusHeight`` will count, this means all ``attributeStatsIncreaseEveryHeight`` will be increment by 1, for that specific entity, in resume every time you go deeper the entities will become stronger and give more loot (by default)
+
+### Health Calculation
+The health of entities is calculated in the spawn moment, we pickup the Entity Base Max Health and increase it to: BaseHealth + BaseHealth * percentageToIncrease, example: ``20 + 20 * 0.5`` = ``20 + 10`` = ``30``
+
+### Damage Calculation
+The damage of entities is calculated in the attack moment, we pickup the Entity Damage and increase it to: damage + damage * percentageToIncrease, example: ``5 + 5 * 0.5`` = ``5 + 2.5`` = ``7.5``
+
+### Loot Calculation
+The loot is calculated in the harvest moment, we pickup the player harvest drop rate and increase it to: defaultHarvest + lootIncrease, example: ``0.5 + 0.8`` = ``1.3``
