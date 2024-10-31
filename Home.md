@@ -15,7 +15,7 @@ If a entity is on blacklist and whitelist at same time is ignored
 Every amount of ``increaseStatsEveryDistance`` a status for distance will be incremented this means all ``attributeStatsIncreaseEveryDistance`` will be increment by 1, for that specific entity, in resume every time you go away from x:0 z:0 the entities will become stronger and give more loot (by default)
 
 ### Height
-Every negative amount of ``increaseStatsEveryDownHeight`` a status for height will be incremented, this is valid only for negative values, this means going up from ``baseStatusHeight`` will not count only number below ``baseStatusHeight`` will count, this means all ``attributeStatsIncreaseEveryHeight`` will be increment by 1, for that specific entity, in resume every time you go deeper the entities will become stronger and give more loot (by default)
+Every negative amount of ``baseStatusHeight`` a status for height will be incremented, this is valid only for negative values, this means going up from ``baseStatusHeight`` will not count only number below ``baseStatusHeight`` will count, this means all ``attributeStatsIncreaseEveryHeight`` will be increment by 1, for that specific entity, in resume every time you go deeper the entities will become stronger and give more loot (by default)
 
 ### Age
 Every ``increaseStatsEveryWorldDays`` days will increase the entities status. (ingame days)
