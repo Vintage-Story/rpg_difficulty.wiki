@@ -1,5 +1,5 @@
 # Configurations
-You can check the configurations [here](https://github.com/LeandroTheDev/rpg_difficulty/wiki/Configurations) and see what each configuration does, to access the configurations files you can find it in modfolder/assets/config/
+You can check the configurations [here](https://github.com/LeandroTheDev/rpg_difficulty/wiki/Configurations) and see what each configuration does, to access the configurations files you can find it in VintagestoryDatapath/ModConfig/RPGDifficulty
 
 # Calculations
 In this sections you will see how every status is calculated
