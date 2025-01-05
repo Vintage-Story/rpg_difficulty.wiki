@@ -28,3 +28,7 @@ The damage of entities is calculated in entity load, we pickup the Entity Damage
 
 ### Loot Calculation
 The loot is calculated in the harvest moment, we pickup the player harvest drop rate and increase it to: defaultHarvest + lootIncrease, example: ``0.5 + 0.8`` = ``1.3``
+
+### Variation
+Variation is calculated after all calculations,
+example in damage: ``15 * variation(0.5) = 7.5`` OR ``15 * variation(1.5) = 22.5``
