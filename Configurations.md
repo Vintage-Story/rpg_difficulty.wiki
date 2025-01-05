@@ -11,6 +11,7 @@ Stores all entities that will receive status increase, everthing else is ignored
 - enableStatusVariation => enable or disable the entities variations when spawning
 - minimumVariableStatusAverage => the minimum status for any entity to be spawned
 - maxVariableStatusAverage => the maximum status for any entity to be spawned
+- maximum...StatusIncreasedBy... => the maximum status for that specific option
 - increaseDamageTier => enable or disable the damage tier manipulation
 - damageTierIncreaseEveryDamage => every this amount of damage from the entity will increase the damage tier
 - rpgOverlayOverwriteLevel => enable or disable rpg overlay compatibility
@@ -35,4 +36,13 @@ Stores all entities that will receive status increase, everthing else is ignored
 - lootStatsIncreaseEveryAge => how much loot will be increased every increaseStatsEveryWorldDays
 - levelUPExperienceIncreaseEveryAge => how much experience will be increased by the player every increaseStatsEveryWorldDays    
 - levelUPSecondsPositionUpdate => every this seconds will refresh player positions to receive more experience in LevelUP
+- entitySpawnConditions => conditions for making any entity to spawn in rpg difficulty parameters
+- > "code": "game:drifter-normal", # Entity ingame code
+- > "minimumDistanceToSpawn": 1000, # Minimum distance for the entity to spawn
+- > "maximumDistanceToSpawn": -1, # Maximum distance for the entity to spawn
+- > "minimumHeightToSpawn": 10, # Minimum height for the entity to spawn
+- > "maximumHeightToSpawn": 30, # Maximum height for the entity to spawn
+- > "minimumAgeToSpawn": 50, # Minimum world days for the entity to spawn
+- > "maximumAgeToSpawn": -1, # Maximum world days for the entity to spawn
+- > "ignoreConditionsForSpawnersAPI": true # If the entity is spawned by a spawner from [SpawnersAPI](https://github.com/LeandroTheDev/spawners_api) the conditions will be ignored
 - enableExtendedLog => disable or enable the extended logs, used when you find some bug and you need to post some [issue](https://github.com/LeandroTheDev/rpg_difficulty/issues)
