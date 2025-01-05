@@ -37,6 +37,7 @@ Stores all entities that will receive status increase, everthing else is ignored
 - levelUPExperienceIncreaseEveryAge => how much experience will be increased by the player every increaseStatsEveryWorldDays    
 - levelUPSecondsPositionUpdate => every this seconds will refresh player positions to receive more experience in LevelUP
 - entitySpawnConditions => conditions for making any entity to spawn in rpg difficulty parameters
+- > ``-1`` means infinite
 - > "code": "game:drifter-normal", # Entity ingame code
 - > "minimumDistanceToSpawn": 1000, # Minimum distance for the entity to spawn
 - > "maximumDistanceToSpawn": -1, # Maximum distance for the entity to spawn
