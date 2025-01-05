@@ -7,7 +7,7 @@ In this sections you will see how every status is calculated
 ### Blacklist / Whitelist
 The Blacklist -> All entities code in the blacklist will be completly ignored in the status calculation
 
-The Whiteist -> Only the entities in this list will be considered in the status calculation
+The Whitelist -> Only the entities in this list will be considered in the status calculation
 
 If a entity is on blacklist and whitelist at same time is ignored
 
@@ -24,7 +24,7 @@ Every ``increaseStatsEveryWorldDays`` days will increase the entities status. (i
 The health of entities is calculated in the spawn moment, we pickup the Entity Base Max Health and increase it to: BaseHealth + BaseHealth * percentageToIncrease, example: ``20 + 20 * 0.5`` = ``20 + 10`` = ``30``
 
 ### Damage Calculation
-The damage of entities is calculated in the attack moment, we pickup the Entity Damage and increase it to: damage + damage * percentageToIncrease, example: ``5 + 5 * 0.5`` = ``5 + 2.5`` = ``7.5``
+The damage of entities is calculated in entity load, we pickup the Entity Damage and increase it to: damage + damage * percentageToIncrease, example: ``5 + 5 * 0.5`` = ``5 + 2.5`` = ``7.5``
 
 ### Loot Calculation
 The loot is calculated in the harvest moment, we pickup the player harvest drop rate and increase it to: defaultHarvest + lootIncrease, example: ``0.5 + 0.8`` = ``1.3``
